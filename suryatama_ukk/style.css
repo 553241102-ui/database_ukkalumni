@@ -1,0 +1,144 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 300ms;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background-color: #ffe9f3; /* pink super soft */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+
+    background-image: url(bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 192, 215, 0.6); /* pink translucent */
+    z-index: -1;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+    color: #ff5ea8; /* pink cerah */
+    text-shadow: 0 0 8px #ffb3d9;
+}
+
+/* Tabel */
+table {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    background-color: #fff0f7; /* pink super light */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(255, 145, 185, 0.35);
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ffbcd4;
+    text-align: left;
+    color: #a94f77;
+}
+
+th {
+    background-color: #ff89b6;
+    color: #fff;
+    text-shadow: 0 0 5px #ffcee1;
+}
+
+tr:nth-child(even) {
+    background-color: #ffe6ef; /* pink light */
+}
+
+/* Link */
+a {
+    text-decoration: none;
+    color: #ff66a8;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #ff99c7;
+}
+
+/* Tombol Tambah Data */
+#tambahdata {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #ffe0eb;
+    color: #c94c79;
+    border: 1px solid #ffb3d4;
+}
+
+#tambahdata:hover {
+    background-color: #ffd0e4;
+    box-shadow: 0 0 10px #ffbad8;
+}
+
+/* Form */
+form {
+    background-color: #fff0f7;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 160, 195, 0.25);
+    margin-top: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+form input,
+form textarea,
+form button,
+select {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #ffb0cd;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #ffe6f1;
+    color: #a94b73;
+}
+
+form input:focus,
+form textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #ff89b6;
+    box-shadow: 0 0 8px #ffc5dd;
+}
+
+form button {
+    background-color: #ff6faf;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #ff529d;
+    box-shadow: 0 0 12px #ffa8ce;
+}
+
+/* Paragraf */
+p {
+    color: #a94b73;
+    margin-top: 10px;
+}
